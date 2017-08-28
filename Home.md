@@ -1,1 +1,5 @@
-# Welcome to the NETCore.RedisKit wiki!
+# NETCore.RedisKit
+
+NETCore.RedisKit is an extension tool for Exchange.Redis.
+
+
